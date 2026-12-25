@@ -1,0 +1,90 @@
+/* general styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding-top: 90px;
+  background: linear-gradient(to bottom, #af67e9, #6565e7);
+  font-family: Arial, sans-serif;
+}
+
+/* card styles */
+
+.card {
+  width: 460px;
+  height: 260px;
+  margin: 0 auto;
+  padding: 22px 28px 18px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(53, 18, 122, 0.25);
+
+  h1 {
+    color: #1e1f36;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .faq-list {
+    margin-top: 13px;
+
+    .faq-item {
+      border-bottom: 1px solid #e7e7e7;
+
+      summary {
+        padding: 7px 0;
+        color: #4a4b5f;
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 14px;
+        list-style: none;
+        cursor: pointer;
+      }
+
+      summary:hover {
+        color: #f47b56;
+      }
+
+      summary:focus {
+        outline: 2px solid #f47b56;
+      }
+
+      summary::after {
+        content: "";
+        display: block;
+        width: 10px;
+        height: 7px;
+        margin-top: 4px;
+        background-image: url("../images/Vicon.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        float: right;
+      }
+
+      p {
+        padding-bottom: 8px;
+        color: #787887;
+        font-size: 10px;
+        font-weight: 400;
+        line-height: 14px;
+      }
+    }
+
+    .faq-item[open] {
+      summary {
+        color: #1e1f36;
+        font-weight: 700;
+      }
+
+      summary::after {
+        transform: rotate(180deg);
+      }
+    }
+  }
+}
